@@ -1,0 +1,3 @@
+template:
+  property: 0    # int
+property: 1
