@@ -11,7 +11,7 @@ The App would enable the user to:
 - A
 
 ## Features Outline
--> Go to [RoadMap](docs\roadmap.md)
+-> Go to [RoadMap](docs/roadmap.md)
 
 ## Dependances
 - Python standart library
@@ -19,14 +19,14 @@ The App would enable the user to:
 ***
 
 ## Documentation
-- [RoadMap](docs\ROADMAP.md)
-- [ChangeLog](docs\CHANGELOG.md)
+- [RoadMap](docs/ROADMAP.md)
+- [ChangeLog](docs/CHANGELOG.md)
 - [Project Arquitecture](docs/arquitecture.md)
 <!--
-- TBD [Instalation](docs\instalation.md)
-- TBD [User guide](docs\usage.md)
-- TBD [Contributing guide](docs\CONTRIBUTING.md)
-- TBD [App Manifesto](docs\MANIFESTO.md)
+- TBD [Instalation](docs/instalation.md)
+- TBD [User guide](docs/usage.md)
+- TBD [Contributing guide](docs/CONTRIBUTING.md)
+- TBD [App Manifesto](docs/MANIFESTO.md)
 -->
 
 <!-- NICE DOCUMENTED REPOS
