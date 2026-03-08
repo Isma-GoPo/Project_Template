@@ -1,24 +1,28 @@
-This is the log file. Its purpose is to have an idea of what I have done when I enter the project long time later.
+# 🔄ChangeLog
+App's ChangeLog with a log of all versions and their features/changes 
+<!-- Its purpose is to have an idea of what I have done when I enter the project long time later. -->
 
-<!-- Template
+<!-- Release Template
 ## vX.X [YYYY-MM-DD] 
-blablabla
+_Short description_
 
-###### _Titles_
-blablablablablabla
+###### _Change/Feature_
+- A
+- B
 
-###### _Optional next steps_
-blablablablablabla
+###### Other changes
+- A
+- B
 -->
 
-## v0.0 [2026-03-08] 
+## v0.0 [YYYY-MM-DD] 
 Start of the project
 
 ###### First steps
 - I defined the basic documentation for the App.
-- I initialised a [repository on GitHub](https://github.com/Isma-GoPo/Recipes_and_Food-Manager)
+- I initialised a [repository on GitHub]()
 
-<!-- Examples of CHANGELOG file
-- 
+<!-- Examples of CHANGELOG files
+- https://obsidian.md/changelog/
 - https://github.com/marktext/marktext/blob/develop/.github/CHANGELOG.md
 -->

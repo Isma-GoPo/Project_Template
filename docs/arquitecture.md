@@ -1,3 +1,6 @@
+# 🛠️Arquitecture
+App's Arquitecture explaining how the code is structured, how the features work internally. Also with modules, classes and method outlines.
+
 ## Main
 <!-- - Load data from json databases
 - Operate

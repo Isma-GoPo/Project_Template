@@ -1,5 +1,5 @@
-# Roadmap
-This is the roadmap of this repository. The features I want to be adding in a future.
+# 🗺️RoadMap
+App's RoadMap with the features which are being currently developed, to be added in a future, and has been already released.
 
 # ⚡Active
 ## Minimum Viable Product
@@ -12,3 +12,8 @@ This is the roadmap of this repository. The features I want to be adding in a fu
 -->
 
 # 🚀Launched
+
+
+<!-- Examples of ROADMAP files
+- https://obsidian.md/roadmap/
+-->

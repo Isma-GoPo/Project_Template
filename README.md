@@ -1,5 +1,24 @@
-## App Description
+# AppName
+<!-- App description --> 
 This app ...
+
+<div align="center"> <h5>
+    <a href="docs/CHANGELOG.md"> ChangeLog </a>
+    <span> | </span>
+    <a href="docs/ROADMAP.md"> RoadMap </a>
+    <span> | </span>
+    <a href="docs/arquitecture.md"> Arquitecture </a>
+    <!-- TBD
+        <a href="docs/instalation.md"> Instalation </a>
+        <span> | </span>
+        <a href="docs/usage.md"> User guide </a>
+        <span> | </span>
+        <a href="docs/CONTRIBUTING.md"> Contributing </a>
+        <span> | </span>
+        <a href="docs/MANIFESTO.md"> Manifesto </a>
+    -->
+</h5> </div>
+
 
 ## Objectives
 <!-- What the project will provide me with / Why I personally want to develop de project -->
@@ -15,23 +34,3 @@ The App would enable the user to:
 
 ## Dependances
 - Python standart library
-
-***
-
-## Documentation
-- [RoadMap](docs/ROADMAP.md)
-- [ChangeLog](docs/CHANGELOG.md)
-- [Project Arquitecture](docs/arquitecture.md)
-<!--
-- TBD [Instalation](docs/instalation.md)
-- TBD [User guide](docs/usage.md)
-- TBD [Contributing guide](docs/CONTRIBUTING.md)
-- TBD [App Manifesto](docs/MANIFESTO.md)
--->
-
-<!-- NICE DOCUMENTED REPOS
-- https://github.com/gorhill/uBlock
-- https://github.com/TeamNewPipe/NewPipe
-- https://github.com/pytorch/pytorch/
-- https://github.com/modular/modular
--->
